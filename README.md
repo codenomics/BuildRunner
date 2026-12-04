@@ -20,15 +20,38 @@ Keeps a folder full of small Windows apps tidy and gets them ready to share. Bui
 
 ## Download
 
-**Latest version: v1.16** (Nov 7, 2026)
+**Latest version: v1.22** (Dec 4, 2026)
 
-- [BuildRunner_v1.16_no-install.zip](https://github.com/codenomics/BuildRunner/releases/download/v1.16/BuildRunner_v1.16_no-install.zip) - 140 KB
-- [BuildRunner_v1.16_Setup.exe](https://github.com/codenomics/BuildRunner/releases/download/v1.16/BuildRunner_v1.16_Setup.exe) - 209 KB
-- [BuildRunner_v1.16_source.zip](https://github.com/codenomics/BuildRunner/releases/download/v1.16/BuildRunner_v1.16_source.zip) - 130 KB
+- [BuildRunner_v1.22_no-install.zip](https://github.com/codenomics/BuildRunner/releases/download/v1.22/BuildRunner_v1.22_no-install.zip) - 186 KB
+- [BuildRunner_v1.22_Setup.exe](https://github.com/codenomics/BuildRunner/releases/download/v1.22/BuildRunner_v1.22_Setup.exe) - 253 KB
+- [BuildRunner_v1.22_source.zip](https://github.com/codenomics/BuildRunner/releases/download/v1.22/BuildRunner_v1.22_source.zip) - 176 KB
 
-What's new in v1.16:
+What's new in v1.22:
 
-- Installers can now run a step from the app when it's uninstalled (an "on uninstall" line in an app's share settings), so apps that change a Windows setting can put it back
+- New Overview tab: each app's stage, open note items, last build, version in the code and last release at a glance
+- Every app now has a stage (Idea, Planning, Building, Testing, Released or Archived). BuildRunner guesses it, and you can pick one yourself with a click
+- "Show:" above the app list hides the stages you don't want to see
+- New idea button: start an idea with a note in the Brainstorming folder before it has an app folder
+- Warns on the Overview tab when the version in the code doesn't match the release
+- Ctrl+Backspace and Ctrl+Delete now delete a whole word in text boxes
+- New Notes tab: each app's Brainstorming and Issues/Changes lists, right in BuildRunner
+- Add, edit, tick off, delete, tuck in and drag lines; move a line to another list; Ctrl+Z undoes
+- Notes with All apps picked: every open Issues/Changes line, by app
+- Make a note for an app that doesn't have one yet
+- Take over from NoteRunner: moves the app notes over safely, step by step
+- Overview shows each Windows app's copies on this PC: the dev build, the installed copy and the newest release, which ones are running, and which one Windows starts at sign-in
+- Buttons to install or update to the newest release, start or close a copy, and switch between the dev build and the installed copy
+- Warnings when both copies are running, the installed copy is behind, or Windows starts a different copy than the one you're using
+- "On this PC" view on the Overview tab: every Windows app at a glance
+- Make zip and Make all ready now warn when the version in the app's code doesn't match the release
+- Pictures in notes: paste a screenshot with Ctrl+V, drag picture files onto a line, or use Add a picture... in a line's menu
+- Notes show small previews of their pictures; click one to open it full size
+- Questions in notes: questions show as cards you answer by clicking a choice or typing your own answer
+- The app list, Overview and Notes tabs show how many questions are waiting for you
+- Notes tab: Hide ticked off / Show ticked off button (remembered between runs)
+- Apps can live outside the main folder: New idea asks where the code will live, and Overview has Set code folder... / Change folder...
+- Moving an app out of the main folder (Organize > Move to another folder...) keeps it listed
+- An app whose outside folder goes missing stays in the list with "folder not found" and a button to fix it
 
 Older versions are on the [Releases page](https://github.com/codenomics/BuildRunner/releases).
 
