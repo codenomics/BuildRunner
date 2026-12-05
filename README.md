@@ -20,17 +20,15 @@ Keeps a folder full of small Windows apps tidy and gets them ready to share. Bui
 
 ## Download
 
-**Latest version: v2.1** (Dec 5, 2026)
+**Latest version: v2.2** (Dec 5, 2026)
 
-- [BuildRunner_v2.1_no-install.zip](https://github.com/codenomics/BuildRunner/releases/download/v2.1/BuildRunner_v2.1_no-install.zip) - 200 KB
-- [BuildRunner_v2.1_Setup.exe](https://github.com/codenomics/BuildRunner/releases/download/v2.1/BuildRunner_v2.1_Setup.exe) - 267 KB
-- [BuildRunner_v2.1_source.zip](https://github.com/codenomics/BuildRunner/releases/download/v2.1/BuildRunner_v2.1_source.zip) - 192 KB
+- [BuildRunner_v2.2_no-install.zip](https://github.com/codenomics/BuildRunner/releases/download/v2.2/BuildRunner_v2.2_no-install.zip) - 200 KB
+- [BuildRunner_v2.2_Setup.exe](https://github.com/codenomics/BuildRunner/releases/download/v2.2/BuildRunner_v2.2_Setup.exe) - 267 KB
+- [BuildRunner_v2.2_source.zip](https://github.com/codenomics/BuildRunner/releases/download/v2.2/BuildRunner_v2.2_source.zip) - 192 KB
 
-What's new in v2.1:
+What's new in v2.2:
 
-- Archive / Unarchive button on an app's Overview: moves the app into your Archived folder (or back) after a warning - nothing is deleted
-- Restart as dev build / Restart as installed copy on BuildRunner's own Overview: BuildRunner closes and opens the other copy
-- Getting started button in the top bar: a how-to for new users, with instructions you can copy for your AI assistant
+- Running Build.bat again without changing anything no longer marks an app as Changed
 
 Older versions are on the [Releases page](https://github.com/codenomics/BuildRunner/releases).
 
