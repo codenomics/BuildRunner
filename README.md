@@ -20,21 +20,15 @@ Keeps a folder full of small Windows apps tidy and gets them ready to share. Bui
 
 ## Download
 
-**Latest version: v2.0** (Dec 5, 2026)
+**Latest version: v2.1** (Dec 5, 2026)
 
-- [BuildRunner_v2.0_no-install.zip](https://github.com/codenomics/BuildRunner/releases/download/v2.0/BuildRunner_v2.0_no-install.zip) - 194 KB
-- [BuildRunner_v2.0_Setup.exe](https://github.com/codenomics/BuildRunner/releases/download/v2.0/BuildRunner_v2.0_Setup.exe) - 261 KB
-- [BuildRunner_v2.0_source.zip](https://github.com/codenomics/BuildRunner/releases/download/v2.0/BuildRunner_v2.0_source.zip) - 186 KB
+- [BuildRunner_v2.1_no-install.zip](https://github.com/codenomics/BuildRunner/releases/download/v2.1/BuildRunner_v2.1_no-install.zip) - 195 KB
+- [BuildRunner_v2.1_Setup.exe](https://github.com/codenomics/BuildRunner/releases/download/v2.1/BuildRunner_v2.1_Setup.exe) - 262 KB
+- [BuildRunner_v2.1_source.zip](https://github.com/codenomics/BuildRunner/releases/download/v2.1/BuildRunner_v2.1_source.zip) - 187 KB
 
-What's new in v2.0:
+What's new in v2.1:
 
-- BuildRunner 2.0: more than a tidy-up and sharing tool - it now tracks your apps from idea to release
-- Overview tab: every app's stage (Idea, Planning, Building, Testing, Released, Archived), its notes, its versions and what's on this PC
-- Notes tab: each app's Brainstorming and Issues/Changes lists, with pictures, questions you answer with a click, and a Hide ticked off button
-- On this PC: the dev build, the installed copy and the newest release side by side, what's running, and which copy Windows starts at sign-in
-- Organize tab: a Files list of each app's folder, with open, show, rename and delete
-- Apps can live outside the main folder
-- Themes: pick one of 15 RunnerSuite looks (Themes button at the top) - Runner stays the normal look
+- Archive / Unarchive button on an app's Overview: moves the app into your Archived folder (or back) after a warning - nothing is deleted
 
 Older versions are on the [Releases page](https://github.com/codenomics/BuildRunner/releases).
 
