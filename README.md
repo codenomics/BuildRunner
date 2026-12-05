@@ -20,18 +20,21 @@ Keeps a folder full of small Windows apps tidy and gets them ready to share. Bui
 
 ## Download
 
-**Latest version: v1.23** (Dec 5, 2026)
+**Latest version: v2.0** (Dec 5, 2026)
 
-- [BuildRunner_v1.23_no-install.zip](https://github.com/codenomics/BuildRunner/releases/download/v1.23/BuildRunner_v1.23_no-install.zip) - 189 KB
-- [BuildRunner_v1.23_Setup.exe](https://github.com/codenomics/BuildRunner/releases/download/v1.23/BuildRunner_v1.23_Setup.exe) - 256 KB
-- [BuildRunner_v1.23_source.zip](https://github.com/codenomics/BuildRunner/releases/download/v1.23/BuildRunner_v1.23_source.zip) - 180 KB
+- [BuildRunner_v2.0_no-install.zip](https://github.com/codenomics/BuildRunner/releases/download/v2.0/BuildRunner_v2.0_no-install.zip) - 194 KB
+- [BuildRunner_v2.0_Setup.exe](https://github.com/codenomics/BuildRunner/releases/download/v2.0/BuildRunner_v2.0_Setup.exe) - 261 KB
+- [BuildRunner_v2.0_source.zip](https://github.com/codenomics/BuildRunner/releases/download/v2.0/BuildRunner_v2.0_source.zip) - 186 KB
 
-What's new in v1.23:
+What's new in v2.0:
 
-- Organize tab: a Files list shows what's in the app's folder, sorted into Built app, Code, Readmes, Notes, Logs, Pictures, Folders, Other and Junk, with sizes and dates
-- Click a file to open it, show it in File Explorer, rename it or send it to the Recycle Bin
-- Clean tab: pictures that no note uses anymore are listed so you can remove them
-- SVG pictures are cleaned of hidden "made by" labels when they go into a zip or installer
+- BuildRunner 2.0: more than a tidy-up and sharing tool - it now tracks your apps from idea to release
+- Overview tab: every app's stage (Idea, Planning, Building, Testing, Released, Archived), its notes, its versions and what's on this PC
+- Notes tab: each app's Brainstorming and Issues/Changes lists, with pictures, questions you answer with a click, and a Hide ticked off button
+- On this PC: the dev build, the installed copy and the newest release side by side, what's running, and which copy Windows starts at sign-in
+- Organize tab: a Files list of each app's folder, with open, show, rename and delete
+- Apps can live outside the main folder
+- Themes: pick one of 15 RunnerSuite looks (Themes button at the top) - Runner stays the normal look
 
 Older versions are on the [Releases page](https://github.com/codenomics/BuildRunner/releases).
 
