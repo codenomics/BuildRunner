@@ -20,16 +20,16 @@ Keeps a folder full of small Windows apps tidy and gets them ready to share. Bui
 
 ## Download
 
-**Latest version: v2.4** (Dec 6, 2026)
+**Latest version: v2.5** (Dec 6, 2026)
 
-- [BuildRunner_v2.4_no-install.zip](https://github.com/codenomics/BuildRunner/releases/download/v2.4/BuildRunner_v2.4_no-install.zip) - 209 KB
-- [BuildRunner_v2.4_Setup.exe](https://github.com/codenomics/BuildRunner/releases/download/v2.4/BuildRunner_v2.4_Setup.exe) - 275 KB
-- [BuildRunner_v2.4_source.zip](https://github.com/codenomics/BuildRunner/releases/download/v2.4/BuildRunner_v2.4_source.zip) - 200 KB
+- [BuildRunner_v2.5_no-install.zip](https://github.com/codenomics/BuildRunner/releases/download/v2.5/BuildRunner_v2.5_no-install.zip) - 211 KB
+- [BuildRunner_v2.5_Setup.exe](https://github.com/codenomics/BuildRunner/releases/download/v2.5/BuildRunner_v2.5_Setup.exe) - 277 KB
+- [BuildRunner_v2.5_source.zip](https://github.com/codenomics/BuildRunner/releases/download/v2.5/BuildRunner_v2.5_source.zip) - 202 KB
 
-What's new in v2.4:
+What's new in v2.5:
 
-- Lines checked off in the notes count as done. An app shows as Testing only when its Testing tab has tests waiting
-- "Ticked off" is now "checked off" everywhere
+- Right-click an app in the list to put it in a category. Categories group apps in the list without moving any folders
+- Plugins is now a category instead of a folder, so plugin folders can stay where their build files expect them
 
 Older versions are on the [Releases page](https://github.com/codenomics/BuildRunner/releases).
 
