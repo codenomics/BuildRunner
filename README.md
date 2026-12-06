@@ -20,19 +20,16 @@ Keeps a folder full of small Windows apps tidy and gets them ready to share. Bui
 
 ## Download
 
-**Latest version: v2.3** (Dec 6, 2026)
+**Latest version: v2.4** (Dec 6, 2026)
 
-- [BuildRunner_v2.3_no-install.zip](https://github.com/codenomics/BuildRunner/releases/download/v2.3/BuildRunner_v2.3_no-install.zip) - 208 KB
-- [BuildRunner_v2.3_Setup.exe](https://github.com/codenomics/BuildRunner/releases/download/v2.3/BuildRunner_v2.3_Setup.exe) - 275 KB
-- [BuildRunner_v2.3_source.zip](https://github.com/codenomics/BuildRunner/releases/download/v2.3/BuildRunner_v2.3_source.zip) - 200 KB
+- [BuildRunner_v2.4_no-install.zip](https://github.com/codenomics/BuildRunner/releases/download/v2.4/BuildRunner_v2.4_no-install.zip) - 209 KB
+- [BuildRunner_v2.4_Setup.exe](https://github.com/codenomics/BuildRunner/releases/download/v2.4/BuildRunner_v2.4_Setup.exe) - 275 KB
+- [BuildRunner_v2.4_source.zip](https://github.com/codenomics/BuildRunner/releases/download/v2.4/BuildRunner_v2.4_source.zip) - 200 KB
 
-What's new in v2.3:
+What's new in v2.4:
 
-- Open and ticked-off counts no longer include the detail lines tucked under a note item
-- Notes always have the same five sections: Scoping, Suggestions, Issues, Changes and Build Phases. Older notes are switched over when you open them (Ctrl+Z undoes it)
-- The text cursor shows, and the words are no longer cut off, while you type in a note
-- Enter after editing a line starts a new line right below it
-- New Testing tab: what to test after each change. Pick Working, Broken or Change; Broken and Change add a line to the notes, and fixes come back to be tested again
+- Lines checked off in the notes count as done. An app shows as Testing only when its Testing tab has tests waiting
+- "Ticked off" is now "checked off" everywhere
 
 Older versions are on the [Releases page](https://github.com/codenomics/BuildRunner/releases).
 
