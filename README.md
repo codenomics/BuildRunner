@@ -4,6 +4,7 @@ Keeps a folder full of small Windows apps tidy and gets them ready to share. Bui
 
 ### Features
 
+- Testing: choose Broken or Change to save feedback in Notes without leaving your test list. Answer later leaves the question open. Use Test later or Waiting for conditions to set a test aside. Find it under Deferred and pick Return to testing from its status menu. Testing, Overview and Share show separate counts for both groups.
 - Clean: finds build logs, old backups, temp files and other leftovers, and sends them to the Recycle Bin with one click.
 - Organize: rename or move an app's folder, open it, or run its build.
 - Share: make a zip, an installer, or both, with a version number and a WHAT'S NEW list that keeps every version's notes.
@@ -20,16 +21,28 @@ Keeps a folder full of small Windows apps tidy and gets them ready to share. Bui
 
 ## Download
 
-**Latest version: v2.5** (Dec 6, 2026)
+**Latest version: v2.6** (Dec 25, 2026)
 
-- [BuildRunner_v2.5_no-install.zip](https://github.com/codenomics/BuildRunner/releases/download/v2.5/BuildRunner_v2.5_no-install.zip) - 211 KB
-- [BuildRunner_v2.5_Setup.exe](https://github.com/codenomics/BuildRunner/releases/download/v2.5/BuildRunner_v2.5_Setup.exe) - 277 KB
-- [BuildRunner_v2.5_source.zip](https://github.com/codenomics/BuildRunner/releases/download/v2.5/BuildRunner_v2.5_source.zip) - 202 KB
+- [BuildRunner_v2.6_no-install.zip](https://github.com/codenomics/BuildRunner/releases/download/v2.6/BuildRunner_v2.6_no-install.zip) - 227 KB
+- [BuildRunner_v2.6_Setup.exe](https://github.com/codenomics/BuildRunner/releases/download/v2.6/BuildRunner_v2.6_Setup.exe) - 293 KB
+- [BuildRunner_v2.6_source.zip](https://github.com/codenomics/BuildRunner/releases/download/v2.6/BuildRunner_v2.6_source.zip) - 218 KB
 
-What's new in v2.5:
+What's new in v2.6:
 
-- Right-click an app in the list to put it in a category. Categories group apps in the list without moving any folders
-- Plugins is now a category instead of a folder, so plugin folders can stay where their build files expect them
+- Profiles: each app can be yours or a work app. + New idea asks whose app it is, and an app's Overview has Change profile...
+- Profiles window in the top bar to add, edit and remove profiles
+- Apps whose profile packages with their own Package.bat can't get a Runner zip or installer by mistake
+- Remove from BuildRunner... on the Overview of an idea, or an app whose folder is gone
+- Share for apps whose profile uses their own Package.bat: run it from BuildRunner, see what it made, check it for blocked names (inside zips too), and upload it to a private GitHub repo
+- Only one copy of BuildRunner runs at a time. Starting it again brings the open window to the front
+- Set tests aside with Test later or Waiting for conditions. Review them in Deferred and see separate counts in Testing, Overview and Share.
+- Give feedback when choosing Broken or Change without leaving Testing, or choose Answer later to fill it in from Notes.
+- The top of the window shows BuildRunner's version, with a DEV label on the dev build
+- Uploading a version that's already on GitHub asks before replacing it
+- Make all ready warns when an app still has open work or tests waiting
+- next-release.txt is kept if it changed while the release was being made, or if it's for a newer version
+- The safety check also keeps other AI helpers' names out of shared files
+- Getting started guide works for any AI helper
 
 Older versions are on the [Releases page](https://github.com/codenomics/BuildRunner/releases).
 
