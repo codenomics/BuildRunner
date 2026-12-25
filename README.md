@@ -29,7 +29,7 @@ Keeps a folder full of small Windows apps tidy and gets them ready to share. Bui
 
 What's new in v2.6:
 
-- Making or uploading one app's release now also warns when it still has open work or tests waiting (before, only Make all ready did)
+- When a version already exists (in Releases or on GitHub), you get one question before anything is made, and Cancel really changes nothing
 
 Older versions are on the [Releases page](https://github.com/codenomics/BuildRunner/releases).
 
