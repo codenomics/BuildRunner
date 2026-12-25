@@ -25,24 +25,11 @@ Keeps a folder full of small Windows apps tidy and gets them ready to share. Bui
 
 - [BuildRunner_v2.6_no-install.zip](https://github.com/codenomics/BuildRunner/releases/download/v2.6/BuildRunner_v2.6_no-install.zip) - 227 KB
 - [BuildRunner_v2.6_Setup.exe](https://github.com/codenomics/BuildRunner/releases/download/v2.6/BuildRunner_v2.6_Setup.exe) - 293 KB
-- [BuildRunner_v2.6_source.zip](https://github.com/codenomics/BuildRunner/releases/download/v2.6/BuildRunner_v2.6_source.zip) - 218 KB
+- [BuildRunner_v2.6_source.zip](https://github.com/codenomics/BuildRunner/releases/download/v2.6/BuildRunner_v2.6_source.zip) - 219 KB
 
 What's new in v2.6:
 
-- Profiles: each app can be yours or a work app. + New idea asks whose app it is, and an app's Overview has Change profile...
-- Profiles window in the top bar to add, edit and remove profiles
-- Apps whose profile packages with their own Package.bat can't get a Runner zip or installer by mistake
-- Remove from BuildRunner... on the Overview of an idea, or an app whose folder is gone
-- Share for apps whose profile uses their own Package.bat: run it from BuildRunner, see what it made, check it for blocked names (inside zips too), and upload it to a private GitHub repo
-- Only one copy of BuildRunner runs at a time. Starting it again brings the open window to the front
-- Set tests aside with Test later or Waiting for conditions. Review them in Deferred and see separate counts in Testing, Overview and Share.
-- Give feedback when choosing Broken or Change without leaving Testing, or choose Answer later to fill it in from Notes.
-- The top of the window shows BuildRunner's version, with a DEV label on the dev build
-- Uploading a version that's already on GitHub asks before replacing it
-- Make all ready warns when an app still has open work or tests waiting
-- next-release.txt is kept if it changed while the release was being made, or if it's for a newer version
-- The safety check also keeps other AI helpers' names out of shared files
-- Getting started guide works for any AI helper
+- Making or uploading one app's release now also warns when it still has open work or tests waiting (before, only Make all ready did)
 
 Older versions are on the [Releases page](https://github.com/codenomics/BuildRunner/releases).
 
